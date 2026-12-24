@@ -131,14 +131,14 @@ We are from different parts of the World, and we have different customs when it 
 
 ## Sick Leave
 
-Everyone has the right to sick leave on days when they don't feel capable of working. A day of sick leave counts as six hours of work done and will be automatically added to your "worked hours". Sick leave can and should be used when taking care of an ill child or spouse.
+Everyone has the right to sick leave on days when they don't feel capable of working. Each sick leave day counts as six hours of work done, so you are paid 80% of a working day's salary for each sick day. Sick days are automatically added to your "worked hours". Sick leave can and should be used when taking care of an ill child or spouse.
 
-There is a total of 20 sick days per year available before unpaid vacation is calculated. For more than five consecutive sick days, a doctor's note is required. If sick for more than 5 days in a month, the salary for those days is capped at 80% of the salary at level 3.
+There is a total of 20 sick days per year available before unpaid vacation is calculated. For more than five consecutive sick days, a doctor's note is required.
 
 ## Parental Leave
 
-All new parents are entitled to a 100 days parental leave which expires after 18 months. Parental leave day is calculated the same way as a sick leave - as six hours of work done.
+All new parents are entitled to a 100 days parental leave which expires after 18 months. Each parental leave day is calculated the same way as a sick day: as six hours of work done, so you are paid 80% of a working day's salary for each parental leave day.
 
-Parental leave days are capped at 80% of the salary at level 3. Monthly allowance and profit sharing are reduced by the number of parental leave days each month.
+Monthly allowance and profit sharing are reduced by the number of parental leave days each month.
 
 We strongly encourage parents to take a minimum of one month parental leave directly after the birth of the child.
