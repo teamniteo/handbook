@@ -127,7 +127,7 @@ While many of us are good friends, we are still a business, not a family. Unlike
    * All Partners need to agree with the termination.
    * When termination is agreed, the person should be notified immediately by the immediate supervisor (usually the one doing the onboarding or has the most interaction with). From this point onwards, the focus is on the work handover that can take up to a maximum of 14 days.
 * In the case of business reasons (like lack of work), no notice is required.
-* Every Nitean (except Trialists) is entitled to a severance package of half a month for each full year worked, up to 3 months. The severance is paid in monthly payouts. In the case of severance, base salary is capped at 80% of level 3 salary (the same for parental and sick leave).
+* Every Nitean (except Trialists) is entitled to a severance package of half a month for each full year worked, up to 3 months. The severance is paid in monthly payouts. In the case of severance, the monthly payout is capped at 80% of the level 3 salary. The level 3 salary is the Base Salary of the third role in the Nitean's career (for example, Senior Engineer), multiplied by their Location Factor, without the Years Factor. For part-time Niteans it is reduced by the same share as their salary, for example to 50% for someone working half-time.
 * If we are hiring for the same position again in the future, they are welcome to apply and will have priority over entirely new people.
 
 ### Resignation
